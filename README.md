@@ -3,10 +3,10 @@
 Full-stack developer (Angular · TypeScript · NestJS · SQL). Finishing a Computer Programming
 degree at UTN (Argentina), graduating January 2026.
 
-## Social Network (Full Stack Capstone)
+## Social Network (Programacion IV)
 
 JWT auth, REST API, MongoDB via Mongoose, SSR with Angular, charts and notifications. Backend
-and frontend as separate apps in one repo. Approved capstone project.
+and frontend as separate apps in one repo. Approved project.
 
 **Stack:** Angular 21 (SSR) · NestJS 11 · MongoDB/Mongoose · JWT · Bootstrap · Chart.js
 
