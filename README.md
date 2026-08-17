@@ -39,7 +39,7 @@ real-time chat and a leaderboard, backed by Supabase.
 
 - [Mate & Fuego](https://github.com/Jeraaa13/Mate-Fuego-2024): employee management app built with a 3-person team over multiple sprints.
 - [Vehicle CRUD (2nd exam)](https://github.com/Jeraaa13/Toranzo.Gerardo.SegundoParcial): C# WinForms app with role-based access and database persistence.
-- [Vehicle CRUD (1st exam)](https://github.com/Jeraaa13/Toranzo.Gerardo.PrimerParcial): earlier version of the same app, in-memory data.
+- [Vehicle CRUD (1st exam)](https://github.com/Jeraaa13/Toranzo.Gerardo.PrimerParcial): earlier version of the same app, JSON file persistence.
 - [PTP-LABO4](https://github.com/Jeraaa13/PTP-LABO4): earlier version of the game room assignment, Firebase backend.
 - [hugo-fast](https://github.com/Jeraaa13/hugo-fast): route planner using the Google Maps Directions API.
 
